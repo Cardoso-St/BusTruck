@@ -1,0 +1,21 @@
+{
+  "motoristas": [
+    {
+      "id": "1746469300716",
+      "nome": "Iguinho",
+      "data_nascimento": "13/12/1940",
+      "carteira_habilitacao": "Acreditamos que tenha",
+      "tipo": "motorista"
+    }
+  ],
+  "onibus": [
+    {
+      "id": "1746469366333",
+      "placa": "6969",
+      "modelo": "Nike",
+      "ano_fabricacao": "2007",
+      "capacidade": "5",
+      "tipo": "onibus"
+    }
+  ]
+}
